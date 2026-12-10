@@ -1,7 +1,5 @@
 # Row 2 Reach
 
-[Read the case study](https://ashwiniyer.com/projects/row2reach)
-
 An Electron desktop application for enriching CSV data with email addresses from Apollo and ZeroBounce APIs, and sending personalized bulk emails.
 
 ## Features
